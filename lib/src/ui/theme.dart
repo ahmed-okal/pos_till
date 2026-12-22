@@ -3,7 +3,8 @@ import 'package:material_ui/material_ui.dart';
 /// One palette, one type scale: a till is looked at all day, so it is quiet.
 ThemeData tillTheme() {
   const seed = Color(0xFF6B4F3A);
-  final scheme = ColorScheme.fromSeed(seedColor: seed, brightness: Brightness.light);
+  final scheme =
+      ColorScheme.fromSeed(seedColor: seed, brightness: Brightness.light);
   return ThemeData(
     colorScheme: scheme,
     useMaterial3: true,

@@ -45,7 +45,8 @@ class CartPanel extends ConsumerWidget {
                     )
                   : ListView.separated(
                       itemCount: cart.lines.length,
-                      separatorBuilder: (context, index) => const Divider(height: 18),
+                      separatorBuilder: (context, index) =>
+                          const Divider(height: 18),
                       itemBuilder: (context, index) {
                         final line = cart.lines[index];
                         return _CartRow(
@@ -82,7 +83,8 @@ class CartPanel extends ConsumerWidget {
 }
 
 class _CartRow extends StatelessWidget {
-  const _CartRow({required this.line, required this.onAdd, required this.onRemove});
+  const _CartRow(
+      {required this.line, required this.onAdd, required this.onRemove});
 
   final CartLine line;
   final VoidCallback onAdd;
@@ -136,7 +138,8 @@ class _CartRow extends StatelessWidget {
 }
 
 class _TotalRow extends StatelessWidget {
-  const _TotalRow({required this.label, required this.value, this.emphasised = false});
+  const _TotalRow(
+      {required this.label, required this.value, this.emphasised = false});
 
   final String label;
   final String value;
@@ -145,7 +148,8 @@ class _TotalRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final style = emphasised ? theme.textTheme.titleLarge : theme.textTheme.bodyMedium;
+    final style =
+        emphasised ? theme.textTheme.titleLarge : theme.textTheme.bodyMedium;
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 2),
       child: Row(

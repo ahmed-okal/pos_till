@@ -30,7 +30,9 @@ class TillScreen extends ConsumerWidget {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
-                  Text('كافيه النخيل', style: theme.textTheme.titleLarge?.copyWith(fontSize: 26)),
+                  Text('كافيه النخيل',
+                      style:
+                          theme.textTheme.titleLarge?.copyWith(fontSize: 26)),
                   const SizedBox(width: 12),
                   Padding(
                     padding: const EdgeInsets.only(bottom: 3),
@@ -56,7 +58,8 @@ class TillScreen extends ConsumerWidget {
                   children: [
                     Expanded(
                       child: GridView.builder(
-                        gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
+                        gridDelegate:
+                            const SliverGridDelegateWithMaxCrossAxisExtent(
                           maxCrossAxisExtent: 210,
                           mainAxisExtent: 162,
                           crossAxisSpacing: 12,
@@ -67,7 +70,8 @@ class TillScreen extends ConsumerWidget {
                           final item = menu[index];
                           return MenuCard(
                             item: item,
-                            onTap: () => ref.read(cartProvider.notifier).add(item),
+                            onTap: () =>
+                                ref.read(cartProvider.notifier).add(item),
                           );
                         },
                       ),
@@ -85,7 +89,8 @@ class TillScreen extends ConsumerWidget {
                           );
                           showDialog<void>(
                             context: context,
-                            builder: (context) => ReceiptDialog(receipt: receipt),
+                            builder: (context) =>
+                                ReceiptDialog(receipt: receipt),
                           );
                         },
                       ),

@@ -32,7 +32,8 @@ class Receipt {
     ];
 
     for (final line in cart.lines) {
-      out.add(_row('${line.quantity} x ${line.item.nameAr}', line.total.format()));
+      out.add(
+          _row('${line.quantity} x ${line.item.nameAr}', line.total.format()));
     }
 
     out

@@ -32,8 +32,7 @@ class Cart {
   /// How many items are in the cart, counting quantities.
   int get itemCount => lines.fold(0, (sum, line) => sum + line.quantity);
 
-  Money get subtotal =>
-      lines.fold(Money.zero, (sum, line) => sum + line.total);
+  Money get subtotal => lines.fold(Money.zero, (sum, line) => sum + line.total);
 
   /// VAT, rounded to the nearest piastre once, on the whole order.
   Money get vat => Money((subtotal.minorUnits * vatRate).round());

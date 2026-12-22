@@ -45,7 +45,8 @@ void main() {
     test('rounds the VAT to the nearest piastre', () {
       expect(const Cart().add(water).vat.format(), '0.70');
       final odd = const Cart(vatRate: 0.14).add(
-        const MenuItem(id: 'x', name: 'x', nameAr: 'x', price: Money(5), category: 'x'),
+        const MenuItem(
+            id: 'x', name: 'x', nameAr: 'x', price: Money(5), category: 'x'),
       );
       expect(odd.vat.format(), '0.01');
     });
